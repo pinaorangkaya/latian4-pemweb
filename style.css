@@ -1,0 +1,38 @@
+li{
+    display: inline;
+}
+
+a:link{
+    color: rgb(103, 103, 103);
+
+} 
+
+a:visited{
+    color: rgb(103, 103, 103);
+}
+
+a:active{
+    color: black;
+}
+
+nav{
+    background-color: aliceblue;
+}
+
+body{
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-image: url(bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-size: larger;
+}
+
+.gambar{
+    border-radius: 250px;
+}
+
+header{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
